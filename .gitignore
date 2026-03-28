@@ -1,0 +1,11 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Generated data (rebuild with db_builder.py)
+data/reime.db
+data/de.txt
+
+# OS
+.DS_Store

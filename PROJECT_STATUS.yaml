@@ -1,0 +1,10 @@
+project: "Reimfinder"
+last_session: 2026-03-28
+tech_stack:
+  - python
+  - sqlite
+  - phonemizer
+  - espeak
+history:
+  - date: 2026-03-28
+    summary: "Erste Claude Code Session. Projekt-Status initialisiert. Bestehendes Projekt: Deutsche Reimsuche via IPA-Phonetik mit SQLite-Datenbank (~ipa-dict) und eSpeak-Fallback."
